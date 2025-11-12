@@ -43,19 +43,28 @@ int main(){
 
     //  for coma separated value
 
+    // string s;
+    // getline(cin,s);
+
+    // stringstream ss(s);
+    // int num;
+    // string temp;
+    // vector<int>arr;
+    // while(getline(ss,temp,',')){
+    //     int num = stoi(temp);
+    //     arr.push_back(num);
+
+
+    // }
+
+    // ip of int and string
+
+    int n;
+    cin>>n;
+    cin.ignore();
     string s;
     getline(cin,s);
-
-    stringstream ss(s);
-    int num;
-    string temp;
-    vector<int>arr;
-    while(getline(ss,temp,',')){
-        int num = stoi(temp);
-        arr.push_back(num);
-
-
-    }
+    cout<<n<<" "<<s<<endl;
 
     return 0;
 }
